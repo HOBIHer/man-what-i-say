@@ -247,9 +247,10 @@ Keep database calls in small reusable functions where reasonable.
 Do not over-engineer.
 Do not add payment, upload, admin panel, or real-name identity.
 
-## README
+## README 
 
 Update README.md with:
+必须完全使用中文完成README
 1. What this demo does
 2. Local setup
 3. Supabase project setup
